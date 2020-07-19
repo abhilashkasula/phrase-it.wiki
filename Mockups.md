@@ -30,6 +30,12 @@
 
 ![Responses](images/mockups/responses.jpg)
 
+### Search
+![Search](images/mockups/search.jpg)
+
+### Profile
+![Profile](images/mockups/profile.jpg)
+
 ### Logout
 
 ![Logout](images/mockups/logout.jpg)
