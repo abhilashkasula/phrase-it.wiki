@@ -25,8 +25,8 @@ story_id | published_time | views
 
 #### Tags
 
-blog_id | tag
-------- | ---
+story_id | tag
+-------- | ---
 1 | explore
 1 | technology
 1 | weblog
@@ -34,8 +34,8 @@ blog_id | tag
 
 #### Claps
 
-blog_id | user_id
-------- | -------
+story_id | user_id
+-------- | -------
 1 | 501
 2 | 500
 
@@ -43,8 +43,8 @@ blog_id | user_id
 
 #### Responses
 
-response_id | blog_id | user_id | time | response
------------ | ------- | ------- | ---- | --------
+response_id | story_id | user_id | time | response
+----------- | -------- | ------- | ---- | --------
 1 | 1 | 500 | 2020-07-17 | Some response
 2 | 1 | 501 | 2020-07-17 | Some response
 
