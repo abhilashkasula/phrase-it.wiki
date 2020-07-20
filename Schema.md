@@ -6,20 +6,21 @@ user_id | username | display_name
 501 | myultimatevision | Nagendra Sai
 
 
+#### Stories
+
+story_id | user_id | title | content
+-------- | ------- | ----- | -------
+1 | 500 | ABC | Some Content
+2 | 500 | DEF | Another Content
+3 | 600 | XYZ | Some other content
+
+
 #### Published_stories
 
-blog_id | user_id | title | Content | published_time | Views | last_edited_time
-------- | ------- | ----- | ------- | -------------- | ----- | ----------------
-1 | 500 | ABC | Some Content | 2020-07-17 | 100 | 2020-07-17
-2 | 501 | XYZ | Some Content | 2020-07-17 | 2 | 2020-07-17
-
-
-#### Drafts
-
-blog_id | user_id | title | Content | last_edited_time
-------- | ------- | ----- | ------- | ----------------
-1 | 600 | Title | Content | 2020-07-17
-2 | 601 | Title | Content | 2020-07-17
+story_id | published_time | views
+-------- | -------------- | -----
+1 | 2020-07-17 | 100
+3 | 2020-07-17 | 2
 
 
 #### Tags
@@ -56,5 +57,3 @@ user_id | follower_id
 500 | 501
 500 | 502
 500 | 600
-
-
