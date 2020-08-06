@@ -4,7 +4,9 @@
 
 1. **Storing images in cloud**: We are storing all the cover images in our local filesystem. We want to move our image storage to some cloud based storage. So we planned to use Cloudinary or Dropbox to store our images.
 
-1. **Frontend code review**: Until now we mostly concentrated on backend code in all our reviews and a little bit of frontend code. So we also need to review thoroughly our frontend code.
+1. **Frontend code review**: Until now we mostly concentrated on backend code in all our reviews and a little bit of frontend code. So we also need to review thoroughly our frontend code. (including css, js and pug files)
+
+1. **Use pug for rendering dashboard stories**: Everywhere in our app, we rendering our stories using pug itself. But in dashboard, we are not rendering using pug. So we want to move that to pug.
 
 1. **Decoupling github user details**: Currently  we are using github username to show in our app. Instead of using github user details, we want to give users an ability to provide user details. For that we should have two separate flows for login and signup.
 
