@@ -14,4 +14,4 @@
 
 1. **Separate router for authenticated user**: Currently, we have a privateRoutes array and a middleware that will check authentication of the user and allow access to privateRoutes. We want to use a separate router instead of a privateRoutes.
 
-1. **Refactoring backend code**: We also identified a few functions to be refactored. We will also refactor those.
+1. **Refactoring backend code**: We also identified a few more functions to be refactored. We will also refactor those.
