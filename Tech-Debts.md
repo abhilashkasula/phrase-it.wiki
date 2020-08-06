@@ -21,3 +21,6 @@ We didn’t prioritize reviewing our tests. So we also need to review our tests.
 
 #### Separate router for authenticated user
 Currently, we have a privateRoutes array and a middleware that will check authentication of the user and allow access to privateRoutes. We want to use a separate router instead of a privateRoutes.
+
+#### Modify 'hasFields' middleware to check for datatype
+We have a middleware hasFields that check whether required fields are present or not for a post request. So, there is a chance that user can give other datatype like strings for id. So we thought of modifying our middleware 'hasFields' to check for types also
