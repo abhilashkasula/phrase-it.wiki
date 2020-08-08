@@ -8,7 +8,7 @@ As of now, we are using sqlite3 as our DB. But, in order to host our app, we def
 We are storing all the cover images in our local filesystem. We want to move our image storage to some cloud based storage. So we planned to use Cloudinary or Dropbox to store our images.
 
 #### Frontend code review
-Until now we mostly concentrated on backend code in all our reviews and a little bit of frontend code. So we also need to review thoroughly our frontend code. (including css, js and pug files)
+We have a few duplications in pug, css and js files. And also need some js refactoring.
 
 #### Use pug for rendering dashboard stories
 Everywhere in our app, we rendering our stories using pug itself. But in dashboard, we are not rendering using pug. So we want to move that to pug.
