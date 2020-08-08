@@ -23,3 +23,5 @@ Currently, we have a privateRoutes array and a middleware that will check authen
 We need to verify whether the uploaded file is an image or not in our server
 
 #### Mock DB client in handlers tests
+
+#### Rename the field image_name to image_url in published_stories table
