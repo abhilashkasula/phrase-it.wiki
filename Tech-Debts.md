@@ -13,7 +13,7 @@ We have a few duplications in pug, css and js files. And also need some js refac
 #### Use pug for rendering dashboard stories
 Everywhere in our app, we rendering our stories using pug itself. But in dashboard, we are not rendering using pug. So we want to move that to pug.
 
-#### Reviewing our tests
+#### Reviewing tests
 We didn’t prioritize reviewing our tests. So we also need to review our tests.
 
 #### Separate router for authenticated user
