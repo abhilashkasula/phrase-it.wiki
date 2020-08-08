@@ -13,9 +13,6 @@ Until now we mostly concentrated on backend code in all our reviews and a little
 #### Use pug for rendering dashboard stories
 Everywhere in our app, we rendering our stories using pug itself. But in dashboard, we are not rendering using pug. So we want to move that to pug.
 
-#### Decoupling github user details
-Currently  we are using github username to show in our app. Instead of using github user details, we want to give users an ability to provide user details. For that we should have two separate flows for login and signup.
-
 #### Reviewing our tests
 We didn’t prioritize reviewing our tests. So we also need to review our tests.
 
