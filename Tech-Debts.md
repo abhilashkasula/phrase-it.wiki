@@ -18,3 +18,6 @@ We didn’t prioritize reviewing our tests. So we also need to review our tests.
 
 #### Separate router for authenticated user
 Currently, we have a privateRoutes array and a middleware that will check authentication of the user and allow access to privateRoutes. We want to use a separate router instead of a privateRoutes.
+
+#### Image type validation
+We need to verify whether the uploaded file is an image or not in our server
